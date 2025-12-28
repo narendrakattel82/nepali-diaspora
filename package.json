@@ -1,0 +1,17 @@
+{
+  "name": "nepali-diaspora-platform",
+  "version": "1.0.0",
+  "description": "Community platform for Nepali diaspora worldwide",
+  "scripts": {
+    "server": "cd server && npm run dev",
+    "client": "cd client && npm run dev",
+    "dev": "concurrently \"npm run server\" \"npm run client\"",
+    "install-all": "npm install && cd server && npm install && cd ../client && npm install"
+  },
+  "keywords": ["nepali", "diaspora", "community", "forum"],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}
